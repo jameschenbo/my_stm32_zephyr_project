@@ -1,0 +1,3 @@
+build:
+  cmake: -DBOARD_ROOT=.
+  kconfig: Kconfig

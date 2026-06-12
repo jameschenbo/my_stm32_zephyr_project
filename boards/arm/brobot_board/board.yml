@@ -1,0 +1,6 @@
+board:
+  name: brobot_board
+  full_name: BRobot STM32F103RC Board
+  vendor: custom
+  socs:
+    - name: stm32f103xe

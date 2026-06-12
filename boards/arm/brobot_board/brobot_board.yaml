@@ -1,0 +1,19 @@
+identifier: brobot_board
+name: BRobot STM32F103RC Board
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+ram: 48
+flash: 256
+supported:
+  - gpio
+  - i2c
+  - spi
+  - pwm
+  - watchdog
+  - adc
+  - counter
+  - rtc
+vendor: custom
